@@ -10,10 +10,10 @@ export default function Home() {
         <section className="hero page-width">
           <div className="hero-copy">
             <p className="eyebrow">THE EVERYDAY EDIT <span>—</span> NO. 01</p>
-            <h1>Small things.<br />Better days.</h1>
+            <h1>ShipYard</h1>
             <p className="hero-description">
-              Considered objects for the rituals that make a day yours. Made
-              with care, chosen to stay.
+              Gear for people who build, run, and explore. Thoughtful everyday
+              essentials, chosen to stay.
             </p>
             <a className="text-link" href="#collection">
               Explore the collection <span aria-hidden="true">↓</span>
@@ -45,7 +45,7 @@ export default function Home() {
         </section>
       </main>
       <footer className="site-footer page-width">
-        <span>FORM &amp; FIELD</span>
+        <span>SHIPYARD</span>
         <span>Thoughtful things, for everyday living.</span>
         <span>© 2026</span>
       </footer>

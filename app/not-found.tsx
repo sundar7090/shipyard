@@ -15,7 +15,7 @@ export default function NotFound() {
         </Link>
       </main>
       <footer className="site-footer page-width">
-        <span>FORM &amp; FIELD</span>
+        <span>SHIPYARD</span>
         <span>Thoughtful things, for everyday living.</span>
         <span>© 2026</span>
       </footer>

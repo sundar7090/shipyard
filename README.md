@@ -1,4 +1,4 @@
-# Form & Field
+# ShipYard
 
 A small, responsive product catalog built with the Next.js App Router and TypeScript. The storefront includes a typed collection, reusable product cards, pre-rendered product detail pages, and a custom not-found page.
 

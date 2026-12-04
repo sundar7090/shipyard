@@ -30,7 +30,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
         <div className="detail-layout">
           <div className="detail-art">
             <ProductArtwork product={product} />
-            <span className="detail-art-note">FORM &amp; FIELD / OBJECT NO. {String(products.indexOf(product) + 1).padStart(2, "0")}</span>
+            <span className="detail-art-note">SHIPYARD / OBJECT NO. {String(products.indexOf(product) + 1).padStart(2, "0")}</span>
           </div>
           <section className="detail-copy">
             <p className="eyebrow">{product.category.toUpperCase()} <span>—</span> MADE TO BE KEPT</p>
@@ -53,7 +53,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
         </div>
       </main>
       <footer className="site-footer page-width">
-        <span>FORM &amp; FIELD</span>
+        <span>SHIPYARD</span>
         <span>Thoughtful things, for everyday living.</span>
         <span>© 2026</span>
       </footer>

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Form & Field — Objects for everyday",
+  title: "ShipYard — Everyday essentials",
   description:
-    "Considered objects for the rituals that make a day yours. Made with care, chosen to stay.",
+    "Gear for people who build, run, and explore. Browse the ShipYard product catalog.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
