@@ -1,7 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { Product } from "../data/products";
 import { formatPrice } from "../data/products";
-import ProductArtwork from "./ProductArtwork";
 
 type ProductCardProps = {
   product: Product;
@@ -11,7 +11,14 @@ export default function ProductCard({ product }: ProductCardProps) {
   return (
     <Link className="product-card" href={`/products/${product.id}`}>
       <div className="product-card-art">
-        <ProductArtwork product={product} />
+        <Image
+          src={product.image}
+          alt={product.name}
+          width={1000}
+          height={750}
+          sizes="(max-width: 760px) 50vw, (max-width: 1240px) 33vw, 400px"
+          className="product-card-image"
+        />
         {product.label && <span className="product-label">{product.label}</span>}
         <span className="card-arrow" aria-hidden="true">↗</span>
       </div>

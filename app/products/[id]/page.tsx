@@ -1,12 +1,41 @@
+import dynamic from "next/dynamic";
+import Image from "next/image";
 import Link from "next/link";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import ProductArtwork from "../../components/ProductArtwork";
 import SiteHeader from "../../components/SiteHeader";
 import { formatPrice, getProduct, products } from "../../data/products";
+
+const Reviews = dynamic(() => import("../../components/Reviews"), {
+  loading: () => (
+    <div className="reviews-loading" role="status">
+      Loading customer reviews…
+    </div>
+  ),
+});
 
 type ProductPageProps = {
   params: Promise<{ id: string }>;
 };
+
+export async function generateMetadata({
+  params,
+}: ProductPageProps): Promise<Metadata> {
+  const { id } = await params;
+  const product = getProduct(id);
+
+  if (!product) {
+    return {
+      title: "Product not found | ShipYard",
+      description: "This product could not be found in the ShipYard catalog.",
+    };
+  }
+
+  return {
+    title: `${product.name} | ShipYard`,
+    description: product.description,
+  };
+}
 
 export function generateStaticParams() {
   return products.map((product) => ({ id: product.id }));
@@ -29,7 +58,14 @@ export default async function ProductPage({ params }: ProductPageProps) {
         </Link>
         <div className="detail-layout">
           <div className="detail-art">
-            <ProductArtwork product={product} />
+            <Image
+              src={product.image}
+              alt={product.name}
+              width={1000}
+              height={750}
+              sizes="(max-width: 760px) 100vw, 50vw"
+              className="detail-image"
+            />
             <span className="detail-art-note">SHIPYARD / OBJECT NO. {String(products.indexOf(product) + 1).padStart(2, "0")}</span>
           </div>
           <section className="detail-copy">
@@ -51,6 +87,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
             </Link>
           </section>
         </div>
+        <Reviews productName={product.name} />
       </main>
       <footer className="site-footer page-width">
         <span>SHIPYARD</span>

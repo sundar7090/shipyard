@@ -1,6 +1,6 @@
 # ShipYard
 
-A small, responsive product catalog built with the Next.js App Router and TypeScript. The storefront includes a typed collection, reusable product cards, pre-rendered product detail pages, and a custom not-found page.
+A responsive product catalog built with the Next.js App Router and TypeScript. It uses local product photography with `next/image`, a self-hosted Inter font, dynamically loaded customer reviews, and page-specific metadata.
 
 ## Getting started
 
@@ -21,3 +21,5 @@ Open [http://localhost:3000](http://localhost:3000) to view the catalog.
 - `npm run lint` — check the project with ESLint
 
 Product data lives in `app/data/products.ts`. Add a product there to include it in the home page and the generated product detail routes.
+
+Product photos are stored in `public/products/` and are served through Next.js image optimization.

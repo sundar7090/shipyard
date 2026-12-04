@@ -14,6 +14,7 @@ export type Product = {
   price: number;
   category: string;
   description: string;
+  image: string;
   material: string;
   artwork: ProductArtwork;
   artBackground: string;
@@ -30,6 +31,7 @@ export const products: Product[] = [
     category: "Tabletop",
     description:
       "A quiet favorite for slow mornings. Hand-finished stoneware with a generous handle and a soft, speckled glaze.",
+    image: "/products/sunday-ceramic-mug.jpg",
     material: "Hand-glazed stoneware",
     artwork: "mug",
     artBackground: "#e7d8c8",
@@ -44,6 +46,7 @@ export const products: Product[] = [
     category: "Coffee & tea",
     description:
       "A simple ritual, made special. This ribbed ceramic dripper and glass carafe bring a little intention to your first cup.",
+    image: "/products/slow-pour-set.jpg",
     material: "Glazed ceramic and borosilicate glass",
     artwork: "pour-over",
     artBackground: "#d9e2d7",
@@ -58,6 +61,7 @@ export const products: Product[] = [
     category: "Carry",
     description:
       "Room for the little things and the unexpected ones. A sturdy everyday carryall in naturally textured cotton canvas.",
+    image: "/products/market-day-tote.jpg",
     material: "Recycled cotton canvas",
     artwork: "tote",
     artBackground: "#e9e3d3",
@@ -71,6 +75,7 @@ export const products: Product[] = [
     category: "Lighting",
     description:
       "A warm pool of light for the end of the day. The compact silhouette feels at home on a bedside table or reading nook.",
+    image: "/products/soft-glow-lamp.jpg",
     material: "Powder-coated steel",
     artwork: "lamp",
     artBackground: "#eadbc6",
@@ -84,6 +89,7 @@ export const products: Product[] = [
     category: "Desk",
     description:
       "A little space to think things through. Lay-flat binding and smooth, responsibly sourced paper for lists, plans, and ideas.",
+    image: "/products/daily-pages-notebook.jpg",
     material: "Recycled paper with cloth cover",
     artwork: "notebook",
     artBackground: "#dfe3e8",
@@ -97,6 +103,7 @@ export const products: Product[] = [
     category: "On the go",
     description:
       "Your everyday hydration, without the fuss. Double-wall insulation keeps drinks cold, and the wide mouth makes refills easy.",
+    image: "/products/stillwater-bottle.jpg",
     material: "Recycled stainless steel",
     artwork: "bottle",
     artBackground: "#d7e4e3",
@@ -110,6 +117,7 @@ export const products: Product[] = [
     category: "Home",
     description:
       "A happy home for your windowsill greenery. The gently rounded form comes with a matching saucer and a drainage hole.",
+    image: "/products/little-leaf-planter.jpg",
     material: "Matte-finish ceramic",
     artwork: "planter",
     artBackground: "#e3e1cf",
@@ -123,6 +131,7 @@ export const products: Product[] = [
     category: "Textiles",
     description:
       "A breathable layer for cool evenings and afternoon naps. Woven from soft recycled cotton with an easy, lived-in feel.",
+    image: "/products/cloud-soft-throw.jpg",
     material: "Recycled cotton blend",
     artwork: "throw",
     artBackground: "#e7dce0",
